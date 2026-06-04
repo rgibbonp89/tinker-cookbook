@@ -39,6 +39,7 @@ def build_config_blueprint() -> chz.Blueprint[train.Config]:
             "lr_schedule": "linear",
             "num_epochs": 1,
             "eval_every": 8,
+            "wandb_project": "tinker-runs",
         }
     )
 
